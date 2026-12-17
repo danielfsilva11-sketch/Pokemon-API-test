@@ -1,30 +1,32 @@
 # Pokédex Explorer
 
-A React + Vite application foundation for an interactive Pokédex powered by PokéAPI.
+A responsive Pokémon catalog powered by PokéAPI, built with React, Vite, Tailwind CSS, and React Router.
 
-## Start the project
+## Run locally
 
-Run `npm install`, then run `npm run dev` to start the local development server.
+1. Install dependencies with `npm install`.
+2. Start the development server with `npm run dev`.
+3. Open the local URL printed by Vite.
 
-## Available scripts
+## Scripts
 
-- `npm run dev` — start the local development server
+- `npm run dev` — start the development server
 - `npm run build` — create a production build
 - `npm run preview` — preview the production build
 
-## Foundation
+## Features
 
-- React with Vite
-- Tailwind CSS via the official Vite plugin
-- React Router
-- Reusable PokéAPI service in `src/services/pokeApi.js`
+- Paginated Pokémon catalog with type badges and responsive cards
+- Current-page filtering by name or Pokédex number, plus exact API lookup
+- Type filters based on the loaded page
+- Pokémon detail pages with artwork, sprites, stats, abilities, cries, moves, and species data
+- Loading and error states, abortable API requests, and light/dark theme preference
+- Bounded dashboard detail requests with fallback cards when an individual request fails
 
-The paginated dashboard and Pokémon detail experience will be built on this foundation.
+## Project layout
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- `src/components` — shared header, cards, and loading UI
+- `src/hooks` — page, lookup, and detail data hooks
+- `src/pages` — Pokédex and Pokémon detail routes
+- `src/services/pokeApi.js` — shared PokéAPI fetch layer
+- `src/styles.css` — responsive styles and themes
